@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Supreme Court Cases | LexIndia</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="../index.html" class="logo">
+        <span class="logo-icon">⚖️</span> LexIndia
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="supreme-court.html" class="active">Supreme Court</a></li>
+          <li><a href="indian-law.html">Indian Law</a></li>
+          <li><a href="traffic-law.html">Traffic Law</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark Mode">🌙</button>
+    </div>
+  </header>
+
+  <div class="breadcrumb">
+    <a href="../index.html">Home</a> &gt; Supreme Court Cases
+  </div>
+
+  <main>
+    <h1 class="section-title">Landmark Supreme Court Cases</h1>
+    <p class="text-center" style="margin-bottom:2rem;">Explore pivotal judgments that have shaped Indian jurisprudence. Use the filters below to find specific cases.</p>
+
+    <!-- Filters -->
+    <div class="filters">
+      <input type="text" id="case-search" class="search-input" placeholder="Search case name or keyword...">
+
+      <select id="year-filter" class="filter-select">
+        <option value="all">All Years</option>
+        <option value="1973">1973</option>
+        <option value="1978">1978</option>
+        <option value="1994">1994</option>
+        <option value="1997">1997</option>
+        <option value="2014">2014</option>
+        <option value="2017">2017</option>
+        <option value="2018">2018</option>
+        <option value="2019">2019</option>
+      </select>
+
+      <select id="subject-filter" class="filter-select">
+        <option value="all">All Subjects</option>
+        <option value="Constitutional">Constitutional</option>
+        <option value="Criminal">Criminal</option>
+        <option value="Civil">Civil</option>
+        <option value="Environmental">Environmental</option>
+        <option value="Women's Rights">Women's Rights</option>
+      </select>
+    </div>
+
+    <!-- Cases List -->
+    <div class="cases-grid">
+      <!-- Case 1 -->
+      <div class="case-card landmark" data-year="1973" data-subject="Constitutional">
+        <h3 class="case-title">Kesavananda Bharati v. State of Kerala</h3>
+        <div class="case-meta">Citation: (1973) 4 SCC 225 | 13-Judge Constitution Bench</div>
+        <p class="case-summary"><strong>Summary:</strong> Established the "Basic Structure Doctrine". The court ruled that while Parliament can amend the Constitution, it cannot alter its foundational principles.</p>
+        <p><strong>Why It Matters:</strong> It safeguards democracy by preventing authoritarian constitutional amendments.</p>
+        <span class="tag">Basic Structure</span>
+      </div>
+
+      <!-- Case 2 -->
+      <div class="case-card landmark" data-year="1978" data-subject="Constitutional">
+        <h3 class="case-title">Maneka Gandhi v. Union of India</h3>
+        <div class="case-meta">Citation: AIR 1978 SC 597 | 7-Judge Bench</div>
+        <p class="case-summary"><strong>Summary:</strong> Expanded Article 21 (Right to Life and Personal Liberty). Held that procedures depriving a person of liberty must be "just, fair and reasonable".</p>
+        <p><strong>Why It Matters:</strong> Transformed Indian administrative law and strengthened individual liberties.</p>
+        <span class="tag">Article 21</span>
+      </div>
+
+      <!-- Case 3 -->
+      <div class="case-card landmark" data-year="1997" data-subject="Women's Rights">
+        <h3 class="case-title">Vishaka v. State of Rajasthan</h3>
+        <div class="case-meta">Citation: AIR 1997 SC 3011 | 3-Judge Bench</div>
+        <p class="case-summary"><strong>Summary:</strong> Laid down the "Vishaka Guidelines" addressing sexual harassment at the workplace, recognizing it as a violation of fundamental rights.</p>
+        <p><strong>Why It Matters:</strong> Paved the way for the POSH Act 2013, ensuring safe working environments for women.</p>
+        <span class="tag">Workplace Safety</span>
+      </div>
+
+      <!-- Case 4 -->
+      <div class="case-card landmark" data-year="2017" data-subject="Constitutional">
+        <h3 class="case-title">Shayara Bano v. Union of India (Triple Talaq)</h3>
+        <div class="case-meta">Citation: (2017) 9 SCC 1 | 5-Judge Constitution Bench</div>
+        <p class="case-summary"><strong>Summary:</strong> Declared the practice of instant Triple Talaq (Talaq-e-Biddat) unconstitutional, calling it manifestly arbitrary.</p>
+        <p><strong>Why It Matters:</strong> A major victory for Muslim women's rights and gender equality.</p>
+        <span class="tag">Gender Justice</span>
+      </div>
+
+      <!-- Case 5 -->
+      <div class="case-card landmark" data-year="2017" data-subject="Constitutional">
+        <h3 class="case-title">Justice K.S. Puttaswamy v. Union of India</h3>
+        <div class="case-meta">Citation: (2017) 10 SCC 1 | 9-Judge Constitution Bench</div>
+        <p class="case-summary"><strong>Summary:</strong> Affirmed that the Right to Privacy is a fundamental right guaranteed under Article 21 of the Constitution.</p>
+        <p><strong>Why It Matters:</strong> Formed the basis for data protection laws and protected personal autonomy.</p>
+        <span class="tag">Privacy</span>
+      </div>
+
+      <!-- Case 6 -->
+      <div class="case-card landmark" data-year="2018" data-subject="Criminal">
+        <h3 class="case-title">Navtej Singh Johar v. Union of India</h3>
+        <div class="case-meta">Citation: (2018) 10 SCC 1 | 5-Judge Constitution Bench</div>
+        <p class="case-summary"><strong>Summary:</strong> Struck down portions of Section 377 of the IPC, decriminalizing consensual same-sex relations between adults.</p>
+        <p><strong>Why It Matters:</strong> A historic step towards LGBTQ+ rights and equality in India.</p>
+        <span class="tag">LGBTQ+ Rights</span>
+      </div>
+
+      <!-- Case 7 -->
+      <div class="case-card landmark" data-year="2019" data-subject="Civil">
+        <h3 class="case-title">M Siddiq (D) Thr Lrs v. Mahant Suresh Das (Ayodhya Verdict)</h3>
+        <div class="case-meta">Citation: (2020) 1 SCC 1 | 5-Judge Bench</div>
+        <p class="case-summary"><strong>Summary:</strong> Resolved the centuries-old Ram Janmabhoomi-Babri Masjid land dispute, awarding the disputed land to the Hindu deity while allocating alternate land for a mosque.</p>
+        <p><strong>Why It Matters:</strong> Brought legal closure to India's most sensitive socio-religious dispute.</p>
+        <span class="tag">Property/Religious</span>
+      </div>
+
+      <!-- Case 8 -->
+      <div class="case-card landmark" data-year="1994" data-subject="Constitutional">
+        <h3 class="case-title">S.R. Bommai v. Union of India</h3>
+        <div class="case-meta">Citation: AIR 1994 SC 1918 | 9-Judge Bench</div>
+        <p class="case-summary"><strong>Summary:</strong> Laid down strict guidelines on the imposition of President's Rule under Article 356, curbing arbitrary dismissal of state governments.</p>
+        <p><strong>Why It Matters:</strong> Strengthened India's federal structure.</p>
+        <span class="tag">Federalism</span>
+      </div>
+
+      <!-- Case 9 -->
+      <div class="case-card landmark" data-year="1986" data-subject="Environmental">
+        <h3 class="case-title">M.C. Mehta v. Union of India (Oleum Gas Leak)</h3>
+        <div class="case-meta">Citation: AIR 1987 SC 1086 | 5-Judge Bench</div>
+        <p class="case-summary"><strong>Summary:</strong> Established the principle of "Absolute Liability" for enterprises engaged in inherently dangerous activities.</p>
+        <p><strong>Why It Matters:</strong> A cornerstone of Indian environmental jurisprudence.</p>
+        <span class="tag">Absolute Liability</span>
+      </div>
+
+      <!-- Case 10 -->
+      <div class="case-card landmark" data-year="2014" data-subject="Criminal">
+        <h3 class="case-title">Arnesh Kumar v. State of Bihar</h3>
+        <div class="case-meta">Citation: (2014) 8 SCC 273 | 2-Judge Bench</div>
+        <p class="case-summary"><strong>Summary:</strong> Issued guidelines to prevent unnecessary arrests under Section 498A IPC (dowry harassment), making it mandatory to record reasons for arrest.</p>
+        <p><strong>Why It Matters:</strong> Checks police abuse of power and protects individuals from arbitrary detention.</p>
+        <span class="tag">Arrest Guidelines</span>
+      </div>
+    </div>
+  </main>
+
+  <button id="back-to-top" class="back-to-top" aria-label="Back to Top">↑</button>
+
+  <footer>
+    <div class="footer-content">
+      <p>&copy; 2024 LexIndia. All rights reserved.</p>
+      <p class="disclaimer-text">For educational purposes only. Not legal advice.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
