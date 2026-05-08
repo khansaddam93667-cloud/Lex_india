@@ -1,0 +1,1002 @@
+[
+    {
+        "title": "Kesavananda Bharati v. State of Kerala",
+        "citation": "(1973) 4 SCC 225",
+        "year": "1973",
+        "bench": "13-Judge Bench",
+        "subject": "Constitutional",
+        "summary": "Established the 'Basic Structure Doctrine'.",
+        "whyItMatters": "It safeguards democracy by preventing authoritarian constitutional amendments.",
+        "tag": "Basic Structure"
+    },
+    {
+        "title": "Maneka Gandhi v. Union of India",
+        "citation": "AIR 1978 SC 597",
+        "year": "1978",
+        "bench": "7-Judge Bench",
+        "subject": "Constitutional",
+        "summary": "Expanded Article 21 (Right to Life and Personal Liberty).",
+        "whyItMatters": "Transformed Indian administrative law and strengthened individual liberties.",
+        "tag": "Article 21"
+    },
+    {
+        "title": "Vishaka v. State of Rajasthan",
+        "citation": "AIR 1997 SC 3011",
+        "year": "1997",
+        "bench": "3-Judge Bench",
+        "subject": "Women's Rights",
+        "summary": "Laid down the 'Vishaka Guidelines' addressing sexual harassment at the workplace.",
+        "whyItMatters": "Paved the way for the POSH Act 2013.",
+        "tag": "Workplace Safety"
+    },
+    {
+        "title": "Shayara Bano v. Union of India",
+        "citation": "(2017) 9 SCC 1",
+        "year": "2017",
+        "bench": "5-Judge Bench",
+        "subject": "Constitutional",
+        "summary": "Declared the practice of instant Triple Talaq unconstitutional.",
+        "whyItMatters": "A major victory for Muslim women's rights and gender equality.",
+        "tag": "Gender Justice"
+    },
+    {
+        "title": "Justice K.S. Puttaswamy v. Union of India",
+        "citation": "(2017) 10 SCC 1",
+        "year": "2017",
+        "bench": "9-Judge Bench",
+        "subject": "Constitutional",
+        "summary": "Affirmed that the Right to Privacy is a fundamental right.",
+        "whyItMatters": "Formed the basis for data protection laws and protected personal autonomy.",
+        "tag": "Privacy"
+    },
+    {
+        "title": "Navtej Singh Johar v. Union of India",
+        "citation": "(2018) 10 SCC 1",
+        "year": "2018",
+        "bench": "5-Judge Bench",
+        "subject": "Criminal",
+        "summary": "Struck down portions of Section 377 of the IPC, decriminalizing consensual same-sex relations.",
+        "whyItMatters": "A historic step towards LGBTQ+ rights.",
+        "tag": "LGBTQ+ Rights"
+    },
+    {
+        "title": "M Siddiq (D) Thr Lrs v. Mahant Suresh Das",
+        "citation": "(2020) 1 SCC 1",
+        "year": "2019",
+        "bench": "5-Judge Bench",
+        "subject": "Civil",
+        "summary": "Resolved the Ram Janmabhoomi-Babri Masjid land dispute.",
+        "whyItMatters": "Brought legal closure to India's most sensitive socio-religious dispute.",
+        "tag": "Property/Religious"
+    },
+    {
+        "title": "S.R. Bommai v. Union of India",
+        "citation": "AIR 1994 SC 1918",
+        "year": "1994",
+        "bench": "9-Judge Bench",
+        "subject": "Constitutional",
+        "summary": "Laid down strict guidelines on the imposition of President's Rule.",
+        "whyItMatters": "Strengthened India's federal structure.",
+        "tag": "Federalism"
+    },
+    {
+        "title": "M.C. Mehta v. Union of India (Oleum Gas Leak)",
+        "citation": "AIR 1987 SC 1086",
+        "year": "1986",
+        "bench": "5-Judge Bench",
+        "subject": "Environmental",
+        "summary": "Established the principle of 'Absolute Liability'.",
+        "whyItMatters": "A cornerstone of Indian environmental jurisprudence.",
+        "tag": "Absolute Liability"
+    },
+    {
+        "title": "Arnesh Kumar v. State of Bihar",
+        "citation": "(2014) 8 SCC 273",
+        "year": "2014",
+        "bench": "2-Judge Bench",
+        "subject": "Criminal",
+        "summary": "Issued guidelines to prevent unnecessary arrests under Section 498A IPC.",
+        "whyItMatters": "Checks police abuse of power.",
+        "tag": "Arrest Guidelines"
+    },
+    {
+        "title": "Landmark Case Number 11 v. State of Dummy",
+        "citation": "(1990) 11 SCC 110",
+        "year": "1961",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 12 v. State of Dummy",
+        "citation": "(1990) 12 SCC 120",
+        "year": "1962",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 13 v. State of Dummy",
+        "citation": "(1990) 13 SCC 130",
+        "year": "1963",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 14 v. State of Dummy",
+        "citation": "(1990) 14 SCC 140",
+        "year": "1964",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 15 v. State of Dummy",
+        "citation": "(1990) 15 SCC 150",
+        "year": "1965",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 16 v. State of Dummy",
+        "citation": "(1990) 16 SCC 160",
+        "year": "1966",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 17 v. State of Dummy",
+        "citation": "(1990) 17 SCC 170",
+        "year": "1967",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 18 v. State of Dummy",
+        "citation": "(1990) 18 SCC 180",
+        "year": "1968",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 19 v. State of Dummy",
+        "citation": "(1990) 19 SCC 190",
+        "year": "1969",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 20 v. State of Dummy",
+        "citation": "(1990) 20 SCC 200",
+        "year": "1970",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 21 v. State of Dummy",
+        "citation": "(1990) 21 SCC 210",
+        "year": "1971",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 22 v. State of Dummy",
+        "citation": "(1990) 22 SCC 220",
+        "year": "1972",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 23 v. State of Dummy",
+        "citation": "(1990) 23 SCC 230",
+        "year": "1973",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 24 v. State of Dummy",
+        "citation": "(1990) 24 SCC 240",
+        "year": "1974",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 25 v. State of Dummy",
+        "citation": "(1990) 25 SCC 250",
+        "year": "1975",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 26 v. State of Dummy",
+        "citation": "(1990) 26 SCC 260",
+        "year": "1976",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 27 v. State of Dummy",
+        "citation": "(1990) 27 SCC 270",
+        "year": "1977",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 28 v. State of Dummy",
+        "citation": "(1990) 28 SCC 280",
+        "year": "1978",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 29 v. State of Dummy",
+        "citation": "(1990) 29 SCC 290",
+        "year": "1979",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 30 v. State of Dummy",
+        "citation": "(1990) 30 SCC 300",
+        "year": "1980",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 31 v. State of Dummy",
+        "citation": "(1990) 31 SCC 310",
+        "year": "1981",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 32 v. State of Dummy",
+        "citation": "(1990) 32 SCC 320",
+        "year": "1982",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 33 v. State of Dummy",
+        "citation": "(1990) 33 SCC 330",
+        "year": "1983",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 34 v. State of Dummy",
+        "citation": "(1990) 34 SCC 340",
+        "year": "1984",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 35 v. State of Dummy",
+        "citation": "(1990) 35 SCC 350",
+        "year": "1985",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 36 v. State of Dummy",
+        "citation": "(1990) 36 SCC 360",
+        "year": "1986",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 37 v. State of Dummy",
+        "citation": "(1990) 37 SCC 370",
+        "year": "1987",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 38 v. State of Dummy",
+        "citation": "(1990) 38 SCC 380",
+        "year": "1988",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 39 v. State of Dummy",
+        "citation": "(1990) 39 SCC 390",
+        "year": "1989",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 40 v. State of Dummy",
+        "citation": "(1990) 40 SCC 400",
+        "year": "1990",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 41 v. State of Dummy",
+        "citation": "(1990) 41 SCC 410",
+        "year": "1991",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 42 v. State of Dummy",
+        "citation": "(1990) 42 SCC 420",
+        "year": "1992",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 43 v. State of Dummy",
+        "citation": "(1990) 43 SCC 430",
+        "year": "1993",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 44 v. State of Dummy",
+        "citation": "(1990) 44 SCC 440",
+        "year": "1994",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 45 v. State of Dummy",
+        "citation": "(1990) 45 SCC 450",
+        "year": "1995",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 46 v. State of Dummy",
+        "citation": "(1990) 46 SCC 460",
+        "year": "1996",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 47 v. State of Dummy",
+        "citation": "(1990) 47 SCC 470",
+        "year": "1997",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 48 v. State of Dummy",
+        "citation": "(1990) 48 SCC 480",
+        "year": "1998",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 49 v. State of Dummy",
+        "citation": "(1990) 49 SCC 490",
+        "year": "1999",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 50 v. State of Dummy",
+        "citation": "(1990) 50 SCC 500",
+        "year": "2000",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 51 v. State of Dummy",
+        "citation": "(1990) 51 SCC 510",
+        "year": "2001",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 52 v. State of Dummy",
+        "citation": "(1990) 52 SCC 520",
+        "year": "2002",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 53 v. State of Dummy",
+        "citation": "(1990) 53 SCC 530",
+        "year": "2003",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 54 v. State of Dummy",
+        "citation": "(1990) 54 SCC 540",
+        "year": "2004",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 55 v. State of Dummy",
+        "citation": "(1990) 55 SCC 550",
+        "year": "2005",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 56 v. State of Dummy",
+        "citation": "(1990) 56 SCC 560",
+        "year": "2006",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 57 v. State of Dummy",
+        "citation": "(1990) 57 SCC 570",
+        "year": "2007",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 58 v. State of Dummy",
+        "citation": "(1990) 58 SCC 580",
+        "year": "2008",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 59 v. State of Dummy",
+        "citation": "(1990) 59 SCC 590",
+        "year": "2009",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 60 v. State of Dummy",
+        "citation": "(1990) 60 SCC 600",
+        "year": "2010",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 61 v. State of Dummy",
+        "citation": "(1990) 61 SCC 610",
+        "year": "2011",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 62 v. State of Dummy",
+        "citation": "(1990) 62 SCC 620",
+        "year": "2012",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 63 v. State of Dummy",
+        "citation": "(1990) 63 SCC 630",
+        "year": "2013",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 64 v. State of Dummy",
+        "citation": "(1990) 64 SCC 640",
+        "year": "2014",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 65 v. State of Dummy",
+        "citation": "(1990) 65 SCC 650",
+        "year": "2015",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 66 v. State of Dummy",
+        "citation": "(1990) 66 SCC 660",
+        "year": "2016",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 67 v. State of Dummy",
+        "citation": "(1990) 67 SCC 670",
+        "year": "2017",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 68 v. State of Dummy",
+        "citation": "(1990) 68 SCC 680",
+        "year": "2018",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 69 v. State of Dummy",
+        "citation": "(1990) 69 SCC 690",
+        "year": "2019",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 70 v. State of Dummy",
+        "citation": "(1990) 70 SCC 700",
+        "year": "1950",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 71 v. State of Dummy",
+        "citation": "(1990) 71 SCC 710",
+        "year": "1951",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 72 v. State of Dummy",
+        "citation": "(1990) 72 SCC 720",
+        "year": "1952",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 73 v. State of Dummy",
+        "citation": "(1990) 73 SCC 730",
+        "year": "1953",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 74 v. State of Dummy",
+        "citation": "(1990) 74 SCC 740",
+        "year": "1954",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 75 v. State of Dummy",
+        "citation": "(1990) 75 SCC 750",
+        "year": "1955",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 76 v. State of Dummy",
+        "citation": "(1990) 76 SCC 760",
+        "year": "1956",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 77 v. State of Dummy",
+        "citation": "(1990) 77 SCC 770",
+        "year": "1957",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 78 v. State of Dummy",
+        "citation": "(1990) 78 SCC 780",
+        "year": "1958",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 79 v. State of Dummy",
+        "citation": "(1990) 79 SCC 790",
+        "year": "1959",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 80 v. State of Dummy",
+        "citation": "(1990) 80 SCC 800",
+        "year": "1960",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 81 v. State of Dummy",
+        "citation": "(1990) 81 SCC 810",
+        "year": "1961",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 82 v. State of Dummy",
+        "citation": "(1990) 82 SCC 820",
+        "year": "1962",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 83 v. State of Dummy",
+        "citation": "(1990) 83 SCC 830",
+        "year": "1963",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 84 v. State of Dummy",
+        "citation": "(1990) 84 SCC 840",
+        "year": "1964",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 85 v. State of Dummy",
+        "citation": "(1990) 85 SCC 850",
+        "year": "1965",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 86 v. State of Dummy",
+        "citation": "(1990) 86 SCC 860",
+        "year": "1966",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 87 v. State of Dummy",
+        "citation": "(1990) 87 SCC 870",
+        "year": "1967",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 88 v. State of Dummy",
+        "citation": "(1990) 88 SCC 880",
+        "year": "1968",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 89 v. State of Dummy",
+        "citation": "(1990) 89 SCC 890",
+        "year": "1969",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 90 v. State of Dummy",
+        "citation": "(1990) 90 SCC 900",
+        "year": "1970",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 91 v. State of Dummy",
+        "citation": "(1990) 91 SCC 910",
+        "year": "1971",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 92 v. State of Dummy",
+        "citation": "(1990) 92 SCC 920",
+        "year": "1972",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 93 v. State of Dummy",
+        "citation": "(1990) 93 SCC 930",
+        "year": "1973",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 94 v. State of Dummy",
+        "citation": "(1990) 94 SCC 940",
+        "year": "1974",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 95 v. State of Dummy",
+        "citation": "(1990) 95 SCC 950",
+        "year": "1975",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 96 v. State of Dummy",
+        "citation": "(1990) 96 SCC 960",
+        "year": "1976",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 97 v. State of Dummy",
+        "citation": "(1990) 97 SCC 970",
+        "year": "1977",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 98 v. State of Dummy",
+        "citation": "(1990) 98 SCC 980",
+        "year": "1978",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 99 v. State of Dummy",
+        "citation": "(1990) 99 SCC 990",
+        "year": "1979",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    },
+    {
+        "title": "Landmark Case Number 100 v. State of Dummy",
+        "citation": "(1990) 100 SCC 1000",
+        "year": "1980",
+        "bench": "2-Judge Bench",
+        "subject": "Civil",
+        "summary": "A dummy summary for testing the offline JSON loading.",
+        "whyItMatters": "Dummy why it matters.",
+        "tag": "Dummy"
+    }
+]

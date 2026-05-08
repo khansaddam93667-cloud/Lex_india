@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LexIndia - Your Gateway to Indian Justice. Comprehensive legal reference for Supreme Court cases, Indian laws, and Traffic regulations.">
+  <meta name="keywords" content="Indian Law, Supreme Court, Traffic Law, Legal Reference, LexIndia">
+  <meta property="og:title" content="LexIndia - Legal Reference Portal">
+  <meta property="og:description" content="Explore Indian laws, landmark Supreme Court cases, and updated traffic rules.">
+  <title>LexIndia | Your Gateway to Indian Justice</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">⚖️</span> LexIndia
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="pages/supreme-court.html">Supreme Court</a></li>
+          <li><a href="pages/indian-law.html">Indian Law</a></li>
+          <li><a href="pages/traffic-law.html">Traffic Law</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark Mode">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <h1>Your Gateway to Indian Justice</h1>
+      <p>A comprehensive, plain-English reference for Indian Laws, Supreme Court Cases, and Traffic Rules.</p>
+      <div class="search-container">
+        <input type="text" id="global-search" class="search-input" placeholder="Search cases, acts, or topics...">
+        <button id="global-search-btn" class="search-btn">Search</button>
+      </div>
+    </section>
+
+    <!-- Feature Pillars -->
+    <section class="features-grid">
+      <a href="pages/supreme-court.html" class="feature-card">
+        <div class="feature-icon">🏛️</div>
+        <h3>Supreme Court Cases</h3>
+        <p>Explore landmark judgments that shaped the nation. Filter by year, bench, and subject.</p>
+      </a>
+      <a href="pages/indian-law.html" class="feature-card">
+        <div class="feature-icon">📖</div>
+        <h3>Indian Law</h3>
+        <p>Understand your rights. Clear summaries of Constitutional, Criminal, Civil, and Cyber laws.</p>
+      </a>
+      <a href="pages/traffic-law.html" class="feature-card">
+        <div class="feature-icon">🚦</div>
+        <h3>Traffic Law</h3>
+        <p>Stay informed about road rules, driving licenses, and the latest penalty amounts.</p>
+      </a>
+    </section>
+
+    <!-- Know Your Rights Widget -->
+    <section>
+      <h2 class="section-title">Know Your Rights</h2>
+      <div class="accordion">
+        <div class="accordion-item">
+          <div class="accordion-header">
+            Right to Information (RTI) <span class="icon">▼</span>
+          </div>
+          <div class="accordion-content">
+            <p>Under the RTI Act 2005, any Indian citizen can request information from a public authority, which is required to reply expeditiously or within thirty days.</p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <div class="accordion-header">
+            Protection from Arbitrary Arrest <span class="icon">▼</span>
+          </div>
+          <div class="accordion-content">
+            <p>You have the right to be informed of the grounds of arrest, the right to consult a legal practitioner, and the right to be produced before a magistrate within 24 hours.</p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <div class="accordion-header">
+            Equal Pay for Equal Work <span class="icon">▼</span>
+          </div>
+          <div class="accordion-content">
+            <p>Enshrined in the Directive Principles of State Policy, both men and women have the right to equal remuneration for identical or similar work.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Cases -->
+    <section>
+      <h2 class="section-title">Featured Landmark Cases</h2>
+      <div class="cases-grid">
+        <div class="case-card landmark">
+          <h3 class="case-title">Kesavananda Bharati v. State of Kerala</h3>
+          <div class="case-meta">1973 | 13-Judge Bench | Constitutional</div>
+          <p class="case-summary">Established the <strong>Basic Structure Doctrine</strong>, ruling that Parliament cannot alter the fundamental structure of the Constitution.</p>
+          <span class="tag">Basic Structure</span>
+        </div>
+        <div class="case-card landmark">
+          <h3 class="case-title">Justice K.S. Puttaswamy v. Union of India</h3>
+          <div class="case-meta">2017 | 9-Judge Bench | Constitutional</div>
+          <p class="case-summary">Unanimously ruled that the <strong>Right to Privacy</strong> is a fundamental right guaranteed under Article 21 of the Constitution.</p>
+          <span class="tag">Privacy Right</span>
+        </div>
+        <div class="case-card landmark">
+          <h3 class="case-title">Navtej Singh Johar v. Union of India</h3>
+          <div class="case-meta">2018 | 5-Judge Bench | Criminal/Constitutional</div>
+          <p class="case-summary">Decriminalized consensual homosexual acts by reading down <strong>Section 377</strong> of the Indian Penal Code.</p>
+          <span class="tag">LGBTQ+ Rights</span>
+        </div>
+      </div>
+      <div class="text-center" style="margin-top:2rem;">
+        <a href="pages/supreme-court.html" class="search-btn" style="text-decoration:none;">View All Cases</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal -->
+  <div id="disclaimer-modal" class="modal">
+    <div class="modal-content">
+      <h2>⚠️ Disclaimer</h2>
+      <p>LexIndia is a platform for educational purposes only. The summaries and information provided do not constitute professional legal advice.</p>
+      <p>Always consult a qualified legal practitioner for your specific legal needs.</p>
+      <button id="accept-disclaimer" class="modal-btn">I Understand</button>
+    </div>
+  </div>
+
+  <button id="back-to-top" class="back-to-top" aria-label="Back to Top">↑</button>
+
+  <!-- AI Chatbot UI -->
+  <div id="chatbot-container" class="chatbot-container">
+    <div class="chatbot-header">
+      <h3>LexAssistant AI</h3>
+      <button id="chatbot-toggle-btn" class="chatbot-toggle-btn">▼</button>
+    </div>
+    <div id="chatbot-body" class="chatbot-body">
+      <div id="chat-messages" class="chat-messages">
+        <div class="message bot-message">
+          Namaste! I am LexAssistant. Ask me any legal query in English or Hindi.
+नमस्ते! मैं लेक्सअसिस्टेंट हूँ। मुझसे अंग्रेजी या हिंदी में कोई भी कानूनी प्रश्न पूछें।
+        </div>
+      </div>
+      <div class="chatbot-input-area">
+        <input type="text" id="chat-input" placeholder="Type your query...">
+        <button id="chat-send-btn">Send</button>
+      </div>
+    </div>
+  </div>
+  <footer>
+    <div class="footer-content">
+      <p>&copy; 2024 LexIndia. All rights reserved.</p>
+      <p class="disclaimer-text">For educational purposes only. Not legal advice.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
