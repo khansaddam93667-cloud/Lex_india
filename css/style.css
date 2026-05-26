@@ -554,3 +554,8 @@ footer {
     flex-wrap: wrap;
   }
 }
+
+/* Utility Classes */
+.hidden {
+  display: none !important;
+}

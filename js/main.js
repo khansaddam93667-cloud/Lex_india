@@ -82,9 +82,9 @@ document.addEventListener('DOMContentLoaded', () => {
       const matchesSubject = selectedSubject === 'all' || subject === selectedSubject;
 
       if (matchesSearch && matchesYear && matchesSubject) {
-        card.style.display = 'block';
+        card.classList.remove('hidden');
       } else {
-        card.style.display = 'none';
+        card.classList.add('hidden');
       }
     });
   }
@@ -194,14 +194,14 @@ document.addEventListener('DOMContentLoaded', () => {
     // Toggle vehicle select based on violation
     violationSelect.addEventListener('change', () => {
       if (violationSelect.value === 'speeding' && vehicleSelect) {
-        vehicleSelect.parentElement.style.display = 'block';
+        vehicleSelect.parentElement.classList.remove('hidden');
       } else if (vehicleSelect) {
-        vehicleSelect.parentElement.style.display = 'none';
+        vehicleSelect.parentElement.classList.add('hidden');
       }
     });
     // Trigger initial state
     if(violationSelect.value !== 'speeding' && vehicleSelect) {
-      vehicleSelect.parentElement.style.display = 'none';
+      vehicleSelect.parentElement.classList.add('hidden');
     }
   }
 });
